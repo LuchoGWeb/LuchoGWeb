@@ -1,4 +1,4 @@
-# Hi! I'm José Luis González 👋
+# Hi! I'm Luis González 👋
 
 ### Junior Backend Developer | Python | SQL
 
@@ -10,7 +10,9 @@ I'm currently expanding my programming knowledge through hands-on learning and p
 
 ### 🛠️ Technologies & Tools
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,mysql,git,github,vscode\&theme=dark)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark" />
+</p>
 
 ### 📚 Currently Learning
 
@@ -40,7 +42,14 @@ I'll be sharing applications, experiments, and complete projects as I progress i
 
 ### 🌐 Connect with Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/lucho-gonzalez/](https://www.linkedin.com/in/lucho-gonzalez/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://luchogweb.com.ar/portfolio/](https://luchogweb.com.ar/portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-Website-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Portfolio-Website-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucho-gonzalez/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://luchogweb.com.ar/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Website-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 
 
