@@ -10,16 +10,16 @@ I'm currently expanding my programming knowledge through hands-on learning and p
 
 ### 🛠️ Technologies & Tools
 
-<a src="https://www.w3schools.com/html/"><img src="https://img.icons8.com/color/48/000000/html-5.png"/></a>
-<a src="https://www.w3schools.com/css/"><img src="https://img.icons8.com/color/48/000000/css3.png"/></a>
-<a src="https://getbootstrap.com/"><img src="https://img.icons8.com/color/48/000000/bootstrap.png"/></a>
-<a src="https://github.com/"><img src="https://img.icons8.com/color/48/000000/sass.png"/></a>
-<a src="https://www.javascript.com/"><img src="https://img.icons8.com/color/48/000000/javascript.png"/></a>
-<a src="https://reactjs.org/"><img src="https://img.icons8.com/color/48/000000/react-native.png"/></a>
-<a src="https://visualstudio.microsoft.com/"><img src="https://img.icons8.com/color/48/000000/visual-studio.png"/></a>
-<a src="https://github.com/"><img src="https://img.icons8.com/color/48/000000/github--v1.png"/></a>
-
-### 📚 Currently Learning
+<a href="https://www.python.org/"><img src="https://img.icons8.com/color/48/python--v1.png"/></a>
+<a href="https://www.djangoproject.com/"><img src="https://img.icons8.com/color/48/django.png"/></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.icons8.com/color/48/api.png"/></a>
+<a href="https://www.mysql.com/"><img src="https://img.icons8.com/color/48/mysql-logo.png"/></a>
+<a href="https://www.postgresql.org/"><img src="https://img.icons8.com/color/48/postgreesql.png"/></a>
+<a href="https://git-scm.com/"><img src="https://img.icons8.com/color/48/git.png"/></a>
+<a href="https://github.com/"><img src="https://img.icons8.com/color/48/github.png"/></a>
+<a href="https://code.visualstudio.com/"><img src="https://img.icons8.com/color/48/visual-studio-code-2019.png"/></a>
+<a href="https://www.docker.com/"><img src="https://img.icons8.com/color/48/docker.png"/></a>
+<a href="https://pytest.org/"><img src="https://img.icons8.com/color/48/test-passed.png"/></a>
 
 - Advanced Python and Object-Oriented Programming.
 - SQL and relational database management.
@@ -28,13 +28,6 @@ I'm currently expanding my programming knowledge through hands-on learning and p
 - Software architecture and project organization.
 - Testing, debugging, and code quality.
 
-### 🎯 Next Learning Goals
-
-- Django
-- FastAPI
-- REST API development
-- Automated testing with pytest
-
 ---
 
 ### 🚀 Projects
@@ -42,19 +35,5 @@ I'm currently expanding my programming knowledge through hands-on learning and p
 I'm building personal projects to put my knowledge into practice and develop my skills as a backend developer.
 
 I'll be sharing applications, experiments, and complete projects as I progress in my learning journey.
-
----
-
-### 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lucho-gonzalez/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://luchogweb.com.ar/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Website-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
 
 
